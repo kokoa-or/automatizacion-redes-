@@ -154,6 +154,21 @@ automatizacion-redes/
         │   ├── 06-verificacion_loopback_nac.png
         │   ├── 07-verificacion_ospf_nac.png
         │   ├── 08-verificacion_ospf_r1.png
+        └── practica-06/
+        ├── evidencias/
+        │        ├── topologia1/
+        │        │   ├── 01-topologia-02.png
+        │        │   ├── 02-configuracion-r1.png
+        │        │   ├── 03-configuracion-r2.png
+        │        ├── topologia2/
+        │        │   ├── 01-topologia-02.png
+        │        │   ├── 02-configuracion-r1.png
+        │        │   ├── 03-configuracion-r2.png
+        │        ├── topologia3/
+        │        │   ├── 01-topologia-02.png
+        │        │   ├── 02-configuracion-r1.png
+        │        │   ├── 03-configuracion-r2.png
+        │   
         └── README.md        
 
 
@@ -212,3 +227,9 @@ Estado: Completada.
 Se creara una topología de red en GNS3 y se configurara un script de automatización utilizando Python para aplicar configuraciones vía Telnet a un router. Esta práctica da continuidad al proyecto integrador “Sistema de automatización y gestión de infraestructura de red”: parte de la topología construida en prácticas previas, aprovecha los conocimientos de Python y los recursos investigados, y agrega la primera interacción automatizada con un dispositivo. Los pasos numerados y las imágenes del procedimiento se presentan más adelante en este documento.
 
 En las prácticas 1 a 4 se preparó el entorno de trabajo, se construyó una infraestructura simulada en GNS3, se representó información de dispositivos con Python y se exploraron recursos técnicos. En esta Práctica 5, el programa comenzará a interactuar con un router de laboratorio para enviar configuraciones y comprobar sus resultados.
+
+Practica 6
+Más scripts en Python para la automatización de redes
+Estado: Completada.
+
+Desarrollar scripts en Python que permitan automatizar tareas de configuración y consulta de dispositivos de red mediante conexiones Telnet. Se busca facilitar la administración de routers, reducir la intervención manual y comprobar el funcionamiento de las configuraciones realizadas en diferentes topologías utilizando GNS3.
