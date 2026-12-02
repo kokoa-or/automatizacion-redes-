@@ -1,0 +1,8 @@
+{
+    "id": 4,
+    "topologia": "Topologia 2",
+    "nombre": "R1",
+    "tipo": "Router",
+    "ip": "10.1.1.1",
+    "estado": "Activo"
+}
