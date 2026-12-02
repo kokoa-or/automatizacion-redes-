@@ -229,7 +229,17 @@ Se creara una topología de red en GNS3 y se configurara un script de automatiza
 En las prácticas 1 a 4 se preparó el entorno de trabajo, se construyó una infraestructura simulada en GNS3, se representó información de dispositivos con Python y se exploraron recursos técnicos. En esta Práctica 5, el programa comenzará a interactuar con un router de laboratorio para enviar configuraciones y comprobar sus resultados.
 
 Practica 6
-Más scripts en Python para la automatización de redes
+Más scripts en Python para la automatización de redes.
 Estado: Completada.
 
 Desarrollar scripts en Python que permitan automatizar tareas de configuración y consulta de dispositivos de red mediante conexiones Telnet. Se busca facilitar la administración de routers, reducir la intervención manual y comprobar el funcionamiento de las configuraciones realizadas en diferentes topologías utilizando GNS3.
+
+Practica 7-8
+Gestión de datos, API REST y pruebas unitarias
+Estado: Completada.
+
+En esta práctica se realizó la gestión y organización de datos de los dispositivos de red pertenecientes a cinco topologías desarrolladas en GNS3. Se creó un archivo JSON para almacenar la información de los dispositivos y se desarrollaron funciones en Python para cargar, buscar y validar los registros.
+
+También se representó la información de un dispositivo en los formatos JSON, YAML y XML, comparando sus características y ventajas. Además, se diseñó una API REST con los métodos GET, POST, PUT y DELETE para administrar los dispositivos.
+
+Finalmente, se implementaron ocho pruebas unitarias utilizando la biblioteca `unittest`, las cuales se ejecutaron correctamente. Con estas actividades se reforzaron los conocimientos sobre gestión de datos, intercambio de información, diseño de API y validación de código en Python.
