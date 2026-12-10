@@ -56,8 +56,5 @@ Se comprobó que la API puede identificar diferentes situaciones incorrectas y r
 ## 8. Resultados obtenidos
 Las nueve pruebas realizadas en Postman fueron exitosas. Se comprobó que la API permite administrar los dispositivos y validar la información recibida antes de almacenarla.
 
-## 9. Evidencias
-Se guardaron capturas de pantalla de las solicitudes realizadas en Postman, mostrando los métodos HTTP, las direcciones de los endpoints, las respuestas y los códigos de estado.
-
-## 10. Conclusión
+## 9. Conclusión
 Durante estas prácticas se comprobó el funcionamiento del sistema de automatización de redes mediante pruebas realizadas en Postman. Se aprendió a validar las operaciones GET, POST, PUT y DELETE, así como a identificar errores mediante los códigos de estado HTTP. También se reforzó el uso de Flask y JSON para desarrollar y administrar una API. Las pruebas permitieron verificar que el sistema responde correctamente ante solicitudes válidas e inválidas.
