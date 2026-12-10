@@ -143,33 +143,114 @@ automatizacion-redes/
         ├── recursos-python.md
         ├── recursos-redes.md
         └── README.md        
-        └── practica-05/
-        │
-        ├── evidencias/
-        │   ├── 01-topologia.png
-        │   ├── 02-direccion_nac.png
-        │   ├── 03-conectividad_r1.png
-        │   ├── 04-acceso_telnet.png
-        │   ├── 05-verificacion_loopback_r1.png
-        │   ├── 06-verificacion_loopback_nac.png
-        │   ├── 07-verificacion_ospf_nac.png
-        │   ├── 08-verificacion_ospf_r1.png
-        └── practica-06/
-        ├── evidencias/
-        │        ├── topologia1/
-        │        │   ├── 01-topologia-02.png
-        │        │   ├── 02-configuracion-r1.png
-        │        │   ├── 03-configuracion-r2.png
-        │        ├── topologia2/
-        │        │   ├── 01-topologia-02.png
-        │        │   ├── 02-configuracion-r1.png
-        │        │   ├── 03-configuracion-r2.png
-        │        ├── topologia3/
-        │        │   ├── 01-topologia-02.png
-        │        │   ├── 02-configuracion-r1.png
-        │        │   ├── 03-configuracion-r2.png
-        │   
-        └── README.md        
+        ├───practica-05
+│   │   │   README.md
+│   │   │   
+│   │   └───evidencias
+│   │           01-topologia.png
+│   │           02-direccion_nac.png
+│   │           03-conectividad_r1.png
+│   │           04-acceso_telnet.png
+│   │           05-verificacion_loopback_r1.png
+│   │           06-verificacion_loopback_nac.png
+│   │           07-verificacion_ospf_nac.png
+│   │           08-verificacion_ospf_r1.png
+│   │           
+│   ├───practica-06
+│   │   │   README.md
+│   │   │   
+│   │   └───evidencias
+│   │       ├───topologia_1
+│   │       │       Ejecucion-04.png
+│   │       │       R1-02.png
+│   │       │       R2-03.png
+│   │       │       topologia-01.png
+│   │       │       
+│   │       ├───topologia_2
+│   │       │       Ejecucion-04.png
+│   │       │       Ejecucion-05.png
+│   │       │       pc-03.png
+│   │       │       R1-02.png
+│   │       │       topologia-01.png
+│   │       │       
+│   │       └───topologia_3
+│   │               Ejecucion-06.png
+│   │               Ejecucion-07.png
+│   │               PC1-04.png
+│   │               PC2-05.png
+│   │               R1-02.png
+│   │               R2-03.png
+│   │               Topologia-01.png
+│   │               
+│   ├───practica-07-08
+│   │   │   README.md
+│   │   │   
+│   │   ├───evidencias
+│   │   │       01-Pruebas_unitarias.png
+│   │   │       02-Disp_json.png
+│   │   │       03-disp_xml.png
+│   │   │       04-disp_yaml.png
+│   │   │       
+│   │   └───formatos-datos
+│   ├───practica-09-10
+│   │   │   README.md
+│   │   │   
+│   │   └───evidencias
+│   │           01-API_Flask.png
+│   │           02-API_Flask.png
+│   │           03-API_JSON.png
+│   │           04-API_JSON.png
+│   │           05-READ.png
+│   │           06-READ.png
+│   │           07-READ.png
+│   │           08-CREATE.png
+│   │           09-CREATE.png
+│   │           10-CREATE.png
+│   │           11-UPDATE.png
+│   │           12-UPDATE.png
+│   │           13-DELETE.png
+│   │           14-DELETE.png
+│   │           15-DELETE.png
+│   │           16-Endpoints.png
+│   │           17-Endpoints.png
+│   │           
+│   └───practica-11-12
+│       │   README.md
+│       │   
+│       └───evidencias
+│               01-Coleccion_postman.png
+│               02-get_disp.png
+│               03-get_id.png
+│               04-post_disp.png
+│               05-put_disp.png
+│               06-delete_disp.png
+│               07-get_error.png
+│               08-post_error.png
+│               09-post_error.png
+│               10-patch_error.png
+│               
+├───src
+│   │   automatizacion_telnet.py
+│   │   dispositivos.py
+│   │   gestion_datos.py
+│   │   hola_mundo.py
+│   │   
+│   ├───api
+│   │       app.py
+│   │       
+│   ├───practica_06
+│   │       topologia_1_routers.py
+│   │       topologia_2_router_switch_pc.py
+│   │       topologia_3_dos_lan.py
+│   │       
+│   └───__pycache__
+│           gestion_datos.cpython-310.pyc
+│           
+└───tests
+    │   test_gestion_datos.py
+    │   
+    └───__pycache__
+            test_gestion_datos.cpython-310.pyc
 
 
 Problemas encontrados y soluciones
@@ -243,3 +324,35 @@ En esta práctica se realizó la gestión y organización de datos de los dispos
 También se representó la información de un dispositivo en los formatos JSON, YAML y XML, comparando sus características y ventajas. Además, se diseñó una API REST con los métodos GET, POST, PUT y DELETE para administrar los dispositivos.
 
 Finalmente, se implementaron ocho pruebas unitarias utilizando la biblioteca `unittest`, las cuales se ejecutaron correctamente. Con estas actividades se reforzaron los conocimientos sobre gestión de datos, intercambio de información, diseño de API y validación de código en Python.
+
+Prácticas 9-10
+Desarrollo de una API REST con Flask para la gestión de dispositivos de red
+Estado: Completada
+
+Desarrollar una API REST utilizando Flask y Python para gestionar dispositivos de red mediante operaciones CRUD (Crear, Consultar, Actualizar y Eliminar), almacenando la información en un archivo JSON.
+
+Tecnologías utilizadas:
+Python.
+Flask.
+JSON.
+Visual Studio Code.
+PowerShell.
+Git y GitHub.
+
+Prácticas 11-12. 
+Pruebas, validación y presentación del sistema de automatización
+Proyecto Integrador - Automatización de Redes
+
+Descripción del proyecto
+El proyecto consiste en desarrollar un sistema de automatización de infraestructura de redes mediante Python y Flask. Permite administrar información de dispositivos de red utilizando una API REST y archivos JSON como almacenamiento de datos.
+
+Comprobar el funcionamiento del sistema mediante pruebas de consulta, registro, actualización y eliminación de dispositivos, así como validar el manejo de errores y las respuestas HTTP.
+
+Herramientas utilizadas:
+Python.
+Flask.
+Postman.
+Visual Studio Code.
+JSON.
+Git y GitHub.
+GNS3.

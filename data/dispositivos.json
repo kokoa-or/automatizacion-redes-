@@ -1,14 +1,5 @@
 [
     {
-        "id": 1,
-        "proyecto": "MiPrimeraTopologia",
-        "topologia": "Topologia 1",
-        "nombre": "PC1",
-        "tipo": "PC",
-        "ip": "10.1.1.1",
-        "estado": "Activo"
-    },
-    {
         "id": 2,
         "proyecto": "MiPrimeraTopologia",
         "topologia": "Topologia 1",
@@ -142,5 +133,12 @@
         "tipo": "PC",
         "ip": "192.168.40.2",
         "estado": "Activo"
+    },
+    {
+        "nombre": "Router de prueba",
+        "tipo": "Router",
+        "ip": "192.168.1.10",
+        "estado": "Activo",
+        "id": 17
     }
 ]
